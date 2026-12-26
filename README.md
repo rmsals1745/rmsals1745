@@ -1,10 +1,19 @@
-# 박근민
+# Justin Avery Park (박근민)
 
-**AI 에이전트 운영체계 설계** — 여러 회사 모델을 팀으로 묶고, 서로 검수하게 만듭니다.
+I build AI agent systems that check each other's work. Based in South Korea.
 
-> 워커 ≠ 검수자. 만든 모델이 자기 결과를 통과시키지 못하게 막는 것이 설계의 중심입니다.
+**Start here**
 
-- 포트폴리오 · 사례 13건: https://parkgeunmin.pages.dev
-- 서비스: 인생딸깍 (inlifeclick.com) — 기획 · 개발 · 배포 · 운영
+- [justregqa](https://github.com/rmsals1745/justregqa): a Q&A agent for regulations in Korea and Hong Kong. It cites the clause or says it doesn't know. Runs offline with no dependencies.
+- [Writing](https://parkgeunmin.pages.dev/en/): what broke, what I changed, and the numbers.
 
-오픈소스 저장소는 대부분 비공개입니다. 사례는 위 포트폴리오에 정리해 두었습니다.
+**What I run**
+
+- A multi-model coding system where one model writes and a different model reviews. 2,498 recorded runs as of December 2026.
+- [inlifeclick](https://inlifeclick.com): an AI writing service for small businesses in Korea, built and operated alone.
+
+Most of my repositories are private. The case studies show what they do and how they performed.
+
+---
+
+한국어 사례 모음: https://parkgeunmin.pages.dev
